@@ -1,5 +1,5 @@
 .sidebar {
-  width: 636px;
+  width: auto;
 }
 
 @media (max-width: 1440px) {
@@ -10,13 +10,18 @@
 
 @media (max-width: 1200px) {
   .sidebar {
-    width: 480px;
+    width: 430px;
   }
 }
 
 @media (max-width: 992px) {
   .sidebar {
     width: 420px;
+  }
+}
+@media (max-width: 900px) {
+  .sidebar {
+    width: 330px;
   }
 }
 

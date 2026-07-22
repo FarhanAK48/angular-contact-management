@@ -1,9 +1,10 @@
 
-<div class="layout">
+
+
+<div class="layout" [class.contact-selected]="isContactSelected$ | async">
   <div class="sid-nav">
     <app-header></app-header>
     <app-sidebar></app-sidebar>
   </div>
   <app-contact-details></app-contact-details>
-
 </div>

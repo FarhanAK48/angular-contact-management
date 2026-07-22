@@ -1,14 +1,15 @@
 <div class="contact-detail">
 
+  <button class="back-btn" (click)="goBack()">
+    <img class="back-icon" src="assets/icons/left-arrow.svg" alt="Back-Button">
+  </button>
+
 
   <div class="profile">
 
     <div class="profile-left">
 
-      <img
-        [src]="contact.image"
-        class="profile-img"
-        alt="User">
+      <img [src]="contact.image" class="profile-img" alt="User">
 
       <div class="profile-info">
 
@@ -17,98 +18,98 @@
 
         <div class="profile-right">
 
-            <button class="message-btn">      
-              <img class="icon msg" src="assets/icons/message-white.svg" alt="">     
-              <span>Message</span>      
-            </button>
-      <button class="icon-btn">              <img class="icon" src="assets/icons/phone.svg" alt="">     
-</button>
-      <button class="icon-btn">↗</button>
-      <button class="icon-btn">              <img class="icon" src="assets/icons/more.svg" alt="">     
-</button>
-    </div>
+          <button class="message-btn">
+            <img class="icon msg" src="assets/icons/message-white.svg" alt="">
+            <span>Message</span>
+          </button>
+          <button class="icon-btn"> <img class="icon" src="assets/icons/phone.svg" alt="">
+          </button>
+          <button class="icon-btn">↗</button>
+          <button class="icon-btn"> <img class="icon" src="assets/icons/more.svg" alt="">
+          </button>
+        </div>
 
       </div>
 
     </div>
 
-    
+
 
   </div>
 
-<div class="detail-row">
+  <div class="detail-row">
 
-  <p class="title">Bio</p>
-
-  <div class="detail-content">
-    <p class="value">
-      {{contact.bio}}
-    </p>
-  </div>
-
-</div>
-
-
-<div class="detail-row1">
- <div class="detail-row-content">
+    <p class="title">Bio</p>
 
     <div class="detail-content">
-      <p class="title">email</p>
+      <p class="value">
+        {{contact.bio}}
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="detail-row1">
+    <div class="detail-row-content">
+
+      <div class="detail-content">
+        <p class="title">email</p>
         <div>
-            <p class="value">{{contact.emails[0]}}</p>
+          <p class="value">{{contact.emails[0]}}</p>
           <p class="value">{{contact.emails[1]}}</p>
 
         </div>
-  </div>
-   <button class="primary-btn">
-      Primary
-    </button>
+      </div>
+      <button class="primary-btn">
+        Primary
+      </button>
     </div>
 
-</div>
+  </div>
 
 
-<div class="detail-row">
-  <p class="title">dial</p>
-  <p class="value">{{contact.dial}}</p>
-
-</div>
-
-
-<div class="detail-row">
-
-  <p class="title">Meeting</p>
-
-  <p class="value">{{contact.meeting}}</p>
-
-</div>
-
-
-<div class="detail-row1">
-
- <div class="detail-row-content">
-    <div class="detail-content">
-      <p class="title">Phone</p>
-        <div>
-             <p class="value">{{contact.phones[0]}}</p>
-  <p class="value">{{contact.phones[0]}}</p>
-
-        </div>
-    
-
-   
+  <div class="detail-row">
+    <p class="title">dial</p>
+    <p class="value">{{contact.dial}}</p>
 
   </div>
-   <button class="primary-btn">
-      Primary
-    </button>
-</div>
-</div>
+
+
+  <div class="detail-row">
+
+    <p class="title">Meeting</p>
+
+    <p class="value">{{contact.meeting}}</p>
+
+  </div>
+
+
+  <div class="detail-row1">
+
+    <div class="detail-row-content">
+      <div class="detail-content">
+        <p class="title">Phone</p>
+        <div>
+          <p class="value">{{contact.phones[0]}}</p>
+          <p class="value">{{contact.phones[0]}}</p>
+
+        </div>
+
+
+
+
+      </div>
+      <button class="primary-btn">
+        Primary
+      </button>
+    </div>
+  </div>
 
 
   <div class="detail-row-social">
 
-    <label>Social</label>
+    <p class="title">Social</p>
 
     <div class="social-icons">
 
@@ -117,23 +118,23 @@
       </button>
 
       <button class="social-btn">
-                <img class="social-icon" src="assets/icons/pintrst.svg" alt="">
+        <img class="social-icon" src="assets/icons/pintrst.svg" alt="">
 
       </button>
 
       <button class="social-btn">
-                <img class="social-icon" src="assets/icons/twitter.svg" alt="">
+        <img class="social-icon" src="assets/icons/twitter.svg" alt="">
 
       </button>
 
-      <button class="social-btn">   
-           <img class="social-icon" src="assets/icons/linkdin.svg" alt="">
-</button>
+      <button class="social-btn">
+        <img class="social-icon" src="assets/icons/linkdin.svg" alt="">
+      </button>
 
-    
 
-      <button class="social-btn">        <img class="social-icon" src="assets/icons/google.svg" alt="">
-</button>
+
+      <button class="social-btn"> <img class="social-icon" src="assets/icons/google.svg" alt="">
+      </button>
 
     </div>
 

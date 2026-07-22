@@ -9,6 +9,17 @@ export class ContactsService {
 
   searchText$ = this.searchText.asObservable();
 
+  private isContactSelectedSource = new BehaviorSubject<boolean>(false);
+isContactSelected$ = this.isContactSelectedSource.asObservable();
+
+showContactDetail() {
+  this.isContactSelectedSource.next(true);
+}
+
+showContactList() {
+  this.isContactSelectedSource.next(false);
+}
+
   setSearch(text: string) {
     this.searchText.next(text);
   }

@@ -1,5 +1,5 @@
 .layout{
-
+width: auto;
 //  display: flex;
   // justify-content: space-between;
   align-items: center;
@@ -20,9 +20,12 @@ label{
     font-weight: 400;
     color: var(--text-secondary);
 }
-
+.search-icon{
+  height: 18px;
+  width: 18px;
+}
 .input {
-  width: 95%;
+  width: 85%;
   height: 44px;
 
 

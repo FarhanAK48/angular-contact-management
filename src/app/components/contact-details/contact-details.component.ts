@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { ContactsService } from 'src/app/Services/contacts.service';
 
 @Component({
@@ -11,6 +11,9 @@ constructor(private contactService: ContactsService) {}
 
 contact: any;
 
+goBack() {
+  this.contactService.showContactList();
+}
 ngOnInit() {
 
   this.contactService.selectedContactId$

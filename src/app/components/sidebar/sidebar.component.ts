@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Output,EventEmitter } from '@angular/core';
 
 @Component({
   selector: 'app-sidebar',
@@ -14,6 +14,12 @@ export class SidebarComponent {
   onSearch(value: string) {
     this.searchText = value;
   }
+
+//   @Output() contactSelected = new EventEmitter<any>();
+
+// selectContact(contact: any) {
+//   this.contactSelected.emit(contact);
+// }
 
 
 }

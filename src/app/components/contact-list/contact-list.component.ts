@@ -26,6 +26,7 @@ ngOnInit(): void {
 
 selectContact(contact: any) {
   this.contactService.setSelectedContact(contact.id);
+  this.contactService.showContactDetail();
 
 }
 

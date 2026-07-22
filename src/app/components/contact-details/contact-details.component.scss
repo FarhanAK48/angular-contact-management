@@ -5,11 +5,32 @@ p {
 .contact-detail {
 
   width: auto;
-
+// height: 100%;
   padding: 30px;
   padding-top: 84px;
 }
+.back-btn{
+  margin-top: 15px;
+  height: 42px;
+  width: 42px;
+  border: none;
+  border-radius: 8px;
+  background: var(--btn-light);
+  display: none;
+}
+.back-icon{
+  height: 18px;
+  width: 18px;
+}
 
+/* Show only on screens smaller than 768px */
+@media (max-width: 768px) {
+    .back-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
 
 .profile {
 
@@ -201,6 +222,25 @@ border: 1px solid var(--btn-light);
 
 }
 
+@media (max-width: 768px) {
+  .title{
+    display: flex;
+  justify-content: start;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .profile {
+  margin-left: 0px;
+  margin-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .contact-detail { padding-top:0px ;}}
+ 
 
 @media (max-width: 768px) {
 
@@ -240,3 +280,9 @@ border: 1px solid var(--btn-light);
   }
 
 }
+
+// .back-btn { display: none; }
+
+// @media (max-width: 768px) {
+//   .back-btn { display: inline-flex; }
+// }
