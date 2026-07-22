@@ -1,0 +1,40 @@
+<p>contact-list works!</p>
+
+
+<div class="contact-item" *ngFor="let contact of contacts" (click)="selectContact(contact)">
+
+    <div class="contact-left">
+
+        <img [src]="contact.image" alt="Profile" class="profile-img">
+
+        <div class="contact-info">
+            <h4>{{ contact.name }}</h4>
+            <p>{{ contact.job }}</p>
+        </div>
+
+    </div>
+
+    <div class="contact-right">
+
+        <!-- Message -->
+        <button class="icon-btn">
+            <img src="assets/icons/message.svg" class="icon">
+        </button>
+        <button class="icon-btn">
+            <img src="assets/icons/phone.svg" class="icon">
+        </button>
+
+        <button class="icon-btn">
+            <img src="assets/icons/more.svg" class="icon">
+        </button>
+
+    </div>
+
+</div>
+
+<!-- <div
+  *ngFor="let contact of contacts"
+  (click)="selectContact(contact)"
+>
+  {{ contact.name }}
+</div> -->

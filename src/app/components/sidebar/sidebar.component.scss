@@ -1,0 +1,33 @@
+.sidebar {
+  width: 636px;
+}
+
+@media (max-width: 1440px) {
+  .sidebar {
+    width: 560px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .sidebar {
+    width: 480px;
+  }
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    width: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .sidebar {
+    width: 100%;
+  }
+}
