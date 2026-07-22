@@ -4,7 +4,7 @@ p {
 }
 .contact-detail {
 
-  width: 100%;
+  width: auto;
 
   padding: 30px;
   padding-top: 84px;
@@ -192,7 +192,12 @@ border: 1px solid var(--btn-light);
   cursor: pointer;
   font-weight: 600;
 }
+.social-icon{
+  height:16px;
+  width: 16px;
+  color: red;
 
+}
 
 
 @media (max-width: 768px) {
