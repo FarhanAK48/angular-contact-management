@@ -1,9 +1,15 @@
-.layout{
-    display: flex;
-    flex: 1;
-    gap: 15px;
 
+.layout {
+    display: flex;
 }
+
 .sid-nav{
     background-color: var(--btn-light);
+}
+
+
+app-contact-details {
+  flex: 1;
+  min-width: 0;
+  display: block; /* Ensures the custom Angular element behaves like a block */
 }

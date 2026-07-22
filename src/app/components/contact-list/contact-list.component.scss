@@ -28,7 +28,32 @@
   border-radius: 8px;
   object-fit: cover;
 }
+.profile-wrapper {
+  position: relative;
+  display: inline-block;
+}
 
+
+
+.status {
+  position: absolute;
+  right: 0px;
+  bottom: 2px;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.online {
+  background: #22c55e; /* Green */
+}
+
+.offline {
+  background: #f97316; /* Orange */
+}
 .contact-info h4 {
   margin: 0;
   font-size: 16px;

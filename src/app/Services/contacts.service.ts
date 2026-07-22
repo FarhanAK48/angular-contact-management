@@ -22,7 +22,8 @@ export class ContactsService {
         name: 'John',
         lastName: 'Doe',
         job: 'UI/UX Designer',
-        phone: '03248475757',   email:'dumy1@gmail.com'
+        phone: '03248475757',   email:'dumy1@gmail.com',
+        isOnline: true
       },
       {
         id: 2,
@@ -30,7 +31,8 @@ export class ContactsService {
         name: 'Emily',
         lastName: 'Johnson',
         job: 'Software Engineer',
-        phone: '03248475757',   email:'dumy2@gmail.com'
+        phone: '03248475757',   email:'dumy2@gmail.com',
+        isOnline: false
 
       },
       {
@@ -38,7 +40,8 @@ export class ContactsService {
         image: 'assets/images/images1.jpg',
         name: 'Michael',
         lastName: 'Williams',
-        job: 'Project Manager', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'Project Manager', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: true
 
       },
       {
@@ -46,7 +49,8 @@ export class ContactsService {
         image: 'assets/images/images1.jpg',
         name: 'Sarah',
         lastName: 'Brown',
-        job: 'Frontend Developer', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'Frontend Developer', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: false
 
       },
       {
@@ -54,7 +58,8 @@ export class ContactsService {
         image: 'assets/images/images2.jpg',
         name: 'David',
         lastName: 'Wilson',
-        job: 'Backend Developer', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'Backend Developer', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: true
 
       },
       {
@@ -62,7 +67,8 @@ export class ContactsService {
         image: 'assets/images/images1.jpg',
         name: 'Sophia',
         lastName: 'Miller',
-        job: 'HR Manager', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'HR Manager', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: false
 
       },
       {
@@ -70,7 +76,8 @@ export class ContactsService {
         image: 'assets/images/images1.jpg',
         name: 'James',
         lastName: 'Taylor',
-        job: 'QA Engineer', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'QA Engineer', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: false
 
       },
       {
@@ -78,7 +85,8 @@ export class ContactsService {
         image: 'assets/images/images2.jpg',
         name: 'Olivia',
         lastName: 'Anderson',
-        job: 'Business Analyst', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'Business Analyst', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: true
 
       },
       {
@@ -86,7 +94,8 @@ export class ContactsService {
         image: 'assets/images/images1.jpg',
         name: 'Daniel',
         lastName: 'Thomas',
-        job: 'DevOps Engineer', phone: '03248475757',   email:'dumy10@gmail.com'
+        job: 'DevOps Engineer', phone: '03248475757',   email:'dumy10@gmail.com',
+        isOnline: false
 
       },
       {
@@ -95,7 +104,8 @@ export class ContactsService {
         name: 'Emma',
         lastName: 'Jackson',
         job: 'Product Manager', phone: '03248475757',
-        email:'dumy10@gmail.com'
+        email:'dumy10@gmail.com',
+        isOnline: true
       }
     ];
 
